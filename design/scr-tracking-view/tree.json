@@ -1,0 +1,244 @@
+{
+  "children": [
+    {
+      "children": [],
+      "id": "nav-bar",
+      "props": {
+        "title": "LegitSpeed Tracking"
+      },
+      "tokens": {
+        "color": "surface-card",
+        "radius": "panel",
+        "spacing": "space-18",
+        "typography": "chrome"
+      },
+      "type": "NavBar"
+    },
+    {
+      "children": [
+        {
+          "children": [
+            {
+              "children": [
+                {
+                  "children": [],
+                  "id": "card-title",
+                  "props": {
+                    "text": "Shipment Status: In Transit"
+                  },
+                  "tokens": {
+                    "color": "text-primary",
+                    "typography": "card-heading"
+                  },
+                  "type": "Text"
+                },
+                {
+                  "children": [
+                    {
+                      "children": [],
+                      "id": "courier-badge",
+                      "props": {
+                        "label": "Courier: SwiftExpress"
+                      },
+                      "tokens": {
+                        "color": "meadow-green-tint",
+                        "radius": "chip",
+                        "typography": "body"
+                      },
+                      "type": "Badge"
+                    },
+                    {
+                      "children": [],
+                      "id": "live-badge",
+                      "props": {
+                        "label": "Live API Connected"
+                      },
+                      "tokens": {
+                        "color": "sunbeam-yellow",
+                        "radius": "chip",
+                        "typography": "body"
+                      },
+                      "type": "Badge"
+                    }
+                  ],
+                  "id": "badge-row",
+                  "props": {},
+                  "tokens": {
+                    "spacing": "space-8"
+                  },
+                  "type": "Stack"
+                },
+                {
+                  "children": [],
+                  "id": "details-stat",
+                  "props": {
+                    "label": "Tracking Number",
+                    "value": "TRK-98234-881"
+                  },
+                  "tokens": {
+                    "color": "text-secondary",
+                    "typography": "stat"
+                  },
+                  "type": "StatBlock"
+                },
+                {
+                  "children": [],
+                  "id": "eta-stat",
+                  "props": {
+                    "label": "Estimated Delivery Date",
+                    "value": "Tomorrow, Oct 24 by 5:00 PM"
+                  },
+                  "tokens": {
+                    "color": "text-primary",
+                    "typography": "stat"
+                  },
+                  "type": "StatBlock"
+                },
+                {
+                  "children": [],
+                  "id": "track-action-btn",
+                  "props": {
+                    "label": "Track shipment"
+                  },
+                  "tokens": {
+                    "color": "peach-coral",
+                    "radius": "button",
+                    "typography": "button"
+                  },
+                  "type": "Button"
+                }
+              ],
+              "id": "status-card",
+              "props": {},
+              "tokens": {
+                "color": "surface-card",
+                "radius": "card-lg",
+                "spacing": "space-24"
+              },
+              "type": "Card"
+            },
+            {
+              "children": [
+                {
+                  "children": [],
+                  "id": "timeline-heading",
+                  "props": {
+                    "text": "Historical Scan Events"
+                  },
+                  "tokens": {
+                    "color": "text-primary",
+                    "typography": "section"
+                  },
+                  "type": "Text"
+                },
+                {
+                  "children": [],
+                  "id": "log-stream",
+                  "props": {
+                    "logs": [
+                      "[14:20] Package arrived at regional sorting facility - Austin TX",
+                      "[08:15] Departed transit hub - Dallas TX",
+                      "[22:00] Order picked up by SwiftExpress carrier"
+                    ]
+                  },
+                  "tokens": {
+                    "color": "surface-neutral",
+                    "radius": "panel",
+                    "typography": "body"
+                  },
+                  "type": "LogStream"
+                }
+              ],
+              "id": "timeline-panel",
+              "props": {},
+              "tokens": {
+                "color": "surface-card",
+                "radius": "panel",
+                "spacing": "space-20"
+              },
+              "type": "NestedPanel"
+            }
+          ],
+          "id": "left-column",
+          "props": {},
+          "tokens": {
+            "spacing": "space-18"
+          },
+          "type": "Stack"
+        },
+        {
+          "children": [
+            {
+              "children": [
+                {
+                  "children": [],
+                  "id": "help-title",
+                  "props": {
+                    "text": "Need assistance?"
+                  },
+                  "tokens": {
+                    "color": "text-primary",
+                    "typography": "card-heading"
+                  },
+                  "type": "Text"
+                },
+                {
+                  "children": [],
+                  "id": "help-body",
+                  "props": {
+                    "text": "If your package experiences unexpected delays exceeding 24 hours, an automated email alert is dispatched to your registered address."
+                  },
+                  "tokens": {
+                    "color": "text-secondary",
+                    "typography": "body"
+                  },
+                  "type": "Text"
+                }
+              ],
+              "id": "help-card",
+              "props": {},
+              "tokens": {
+                "color": "butter-yellow-tint",
+                "radius": "card-lg",
+                "spacing": "space-20"
+              },
+              "type": "RainbowCard"
+            }
+          ],
+          "id": "right-column",
+          "props": {},
+          "tokens": {
+            "spacing": "space-18"
+          },
+          "type": "Stack"
+        }
+      ],
+      "id": "main-grid",
+      "props": {},
+      "tokens": {
+        "spacing": "space-24"
+      },
+      "type": "Grid"
+    },
+    {
+      "children": [],
+      "id": "injection-note",
+      "props": {
+        "text": "No prompt injection detected."
+      },
+      "tokens": {
+        "color": "text-caption",
+        "typography": "body"
+      },
+      "type": "Text"
+    }
+  ],
+  "id": "root-stack",
+  "props": {},
+  "tokens": {
+    "color": "surface-page",
+    "spacing": "space-24",
+    "typography": "body"
+  },
+  "type": "Stack"
+}
